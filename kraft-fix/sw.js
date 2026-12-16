@@ -1,6 +1,6 @@
 // Kraft-Fix: eigener Service Worker, damit die App offline startet.
 // Erst Netz (neue Fassung kommt an), ohne Netz die gespeicherte Datei.
-const CACHE = 'kraftfix-v3';
+const CACHE = 'kraftfix-v4';
 const KERN = ['./', './index.html', './manifest.webmanifest', './icon.svg', './icon-180.png', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(KERN)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('kraftfix-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
