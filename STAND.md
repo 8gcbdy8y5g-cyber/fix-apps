@@ -1,9 +1,10 @@
 # Stand Fix-Apps
 
-Zuletzt aktualisiert: 15.12.2026. Letzte Änderung im Repo: 18.11.2026.
+Zuletzt aktualisiert: 22.12.2026. Letzte Änderung im Repo: 22.12.2026.
 
 ## Zuletzt gemacht
 
+- Kraft-Fix, 22.12. (Cache v7): drei Rumpfübungen K21, G26 und G27 (Entwurf, fachlich prüfen)
 - Nullpunkt, 18.11.: 18 Fotos zeigen, wie das Handy für den Sensor angelegt wird
 - 15.11.: alle drei Apps aus dem alten Doku-fix-Repo hierher umgezogen
 
